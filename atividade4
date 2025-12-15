@@ -1,0 +1,28 @@
+Create database Grautec 
+use Grautec;
+create table alunos(
+id int primary key,
+nome varchar(100)
+cpf int,
+idade int,
+telefone varchar(50),
+);
+
+Create table professor(
+id int primary key,
+nome varchar(100),
+idade int,
+telefone varchar(50),
+);
+
+Create table cursos(
+id int primary key,
+nome varchar (100),
+tempo int
+);
+
+Create table disciplina(
+id int primary key,
+nome varchar (100),
+tempo int
+);
